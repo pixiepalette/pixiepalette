@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=F8C8DC" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=E7B8C8" width="100%" />
 </p>
 
-# ✦ fae
+<h1 align="center">✦ fae ✦</h1>
 
-<div align="center">
-
+<p align="center">
 somewhere between moonlight and imagination.
+</p>
 
+<p align="center">
 a quiet little corner for curious ideas,
 soft colours, and stardust.
+</p>
 
-<h3>⋆ welcome to the atelier ⋆</h3>
-
-</div>
+<h3 align="center">⋆ welcome to the atelier ⋆</h3>
 
 ---
 
-## ☾ little things
+### ☾ little things
 
 ⌘ collecting stars and stories  
 ⌘ finding beauty in ordinary moments  
